@@ -129,9 +129,6 @@ Electric-Vehicle-Analysis/
 
 Clone the repository:
 
-git clone https://github.com/yourusername/Electric-Vehicle-Analysis.git
-
-
 Install required libraries:
 
 pip install pandas numpy matplotlib seaborn
